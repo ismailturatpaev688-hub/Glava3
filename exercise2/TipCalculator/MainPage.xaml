@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:TipCalculator"
+             x:Class="TipCalculator.MainPage">
+
+    <!-- Добавил кнопки, цвета, текст и размеры -->
+    <VerticalStackLayout Padding="40" Spacing="10">
+
+        <HorizontalStackLayout Spacing="20">
+            <Label Text="Счёт" WidthRequest="100" VerticalOptions="Center" />
+            <Entry x:Name="billInput" Placeholder="Введите число" Keyboard="Numeric" />
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout Margin="0,20,0,0" Spacing="10">
+            <Label Text="Чай"  WidthRequest="100" />
+            <Label x:Name="tipOutput" Text="0.00" />
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout Spacing="10">
+            <Label Text="Итого" WidthRequest="100"/>
+            <Label x:Name="totalOutput" Text="0.00" />
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout VerticalOptions="End" Spacing="10">
+            <Label Text="Процент чая" WidthRequest="100"/>
+            <Label x:Name="tipPercent" Text="15%" />
+        </HorizontalStackLayout>
+
+        <Slider x:Name="tipPercentSlider" Minimum="0" Maximum="100" Value="15" />
+
+        <HorizontalStackLayout Margin="0,20,0,0" Spacing="10" Grid.Row="0">
+            <Button Text="10%" Clicked="OnNormalTip" WidthRequest="150" HorizontalOptions="Center" BackgroundColor="#4682B4"/>
+            <Button Text="20%" Clicked="OnGenerousTip"  WidthRequest="150" HorizontalOptions="Center" BackgroundColor="#4682B4"/>
+            <Button Text="35%" Clicked="OnNormalTip1" WidthRequest="150" HorizontalOptions="Center" BackgroundColor="CadetBlue"/>
+            <Button Text="50%" Clicked="OnGenerousTip1"  WidthRequest="150" HorizontalOptions="Center" BackgroundColor="CadetBlue"/>
+            <Button Text="65%" Clicked="OnNormalTip2" WidthRequest="150" HorizontalOptions="Center" BackgroundColor="#2E8B57"/>
+            <Button Text="75%" Clicked="OnGenerousTip2"  WidthRequest="150" HorizontalOptions="Center" BackgroundColor="#2E8B57"/>
+            <Button Text="90%" Clicked="OnNormalTip3" WidthRequest="150" HorizontalOptions="Center" BackgroundColor="ForestGreen"/>
+            <Button Text="100%" Clicked="OnGenerousTip3"  WidthRequest="150" HorizontalOptions="Center" BackgroundColor="ForestGreen"/>
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout Margin="0,20,0,0" Spacing="10">
+            <Button x:Name="roundDown" Text="Округлить в меньшую сторону" WidthRequest="250" HorizontalOptions="Center" BackgroundColor="Blue"/>
+            <Button x:Name="roundUp"   Text="Округлить в большую сторону" WidthRequest="250" HorizontalOptions="Center" BackgroundColor="Blue"/>
+        </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+
+</ContentPage>

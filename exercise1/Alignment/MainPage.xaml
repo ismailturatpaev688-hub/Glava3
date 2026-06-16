@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Alignment"
+             x:Class="Alignment.MainPage">
+
+    <Grid Padding="200" RowSpacing="10" RowDefinitions="50,50,*">
+
+        <HorizontalStackLayout Grid.Row="0" Spacing="10">
+            <Label Text="Horizontal" VerticalOptions="Center" />
+            <Button Text="Start"  Clicked="OnHorizontalStartClicked"  />
+            <Button Text="Center" Clicked="OnHorizontalCenterClicked" />
+            <Button Text="End"    Clicked="OnHorizontalEndClicked"    />
+            <Button Text="Fill"   Clicked="OnHorizontalFillClicked"   />
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout  Grid.Row="1" Spacing="10">
+            <Label Text="Vertical" VerticalOptions="Center" />
+            <Button Text="Start"  Clicked="OnVerticalStartClicked"  />
+            <Button Text="Center" Clicked="OnVerticalCenterClicked" />
+            <Button Text="End"    Clicked="OnVerticalEndClicked"    />
+            <Button Text="Fill"   Clicked="OnVerticalFillClicked"   />
+        </HorizontalStackLayout>
+        <!-- Изменил размер, цвет и текст -->
+        <Label Grid.Row="2" FontSize="50" x:Name="target" BackgroundColor="MidnightBlue" Text="Ночь" />
+        <Label
+            Text="Добро пожаловать!"
+            BackgroundColor="Navy"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            WidthRequest="164"
+            HeightRequest="190"
+            FontSize="37"/>
+    </Grid>
+
+</ContentPage>
